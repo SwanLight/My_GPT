@@ -1,0 +1,20 @@
+# MyGPT 64M Full Reproduction Run
+started_at=2026-06-10T01:26:10+00:00
+host=kaic-4f69d820-793e-43b1-bd33-47bd5f679b80-0
+workdir=/root/mygpt_work/mygpt-src
+python=Python 3.11.13
+torch=2.7.1+cu128
+cuda_available=True
+gpu_count=8
+gpu_0=NVIDIA GeForce RTX 4090
+gpu_1=NVIDIA GeForce RTX 4090
+gpu_2=NVIDIA GeForce RTX 4090
+gpu_3=NVIDIA GeForce RTX 4090
+gpu_4=NVIDIA GeForce RTX 4090
+gpu_5=NVIDIA GeForce RTX 4090
+gpu_6=NVIDIA GeForce RTX 4090
+gpu_7=NVIDIA GeForce RTX 4090
+dataset_source=ModelScope gongjy/minimind_dataset
+pretrain_data=dataset/pretrain_t2t.jsonl
+sft_data=dataset/sft_t2t.jsonl
+model_config=hidden_size=768,num_hidden_layers=8,use_moe=0

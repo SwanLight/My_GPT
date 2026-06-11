@@ -1,0 +1,8 @@
+customtkinter==5.2.2
+datasets==3.6.0
+numpy==1.26.4
+tokenizers==0.22.1
+torch==2.6.0
+transformers==4.57.6
+swanlab==0.7.11
+modelscope==1.37.0

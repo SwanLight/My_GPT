@@ -1,0 +1,5 @@
+stage,points,first_loss,min_loss,last_loss,final_epoch,final_step,total_steps_per_epoch
+pretrain,1324,7.4235,1.4754,1.7667,2,33082,33082
+sft,1598,1.8728,0.9485,1.2343,2,39918,39918
+lora_medical,100,1.5867,1.3196,1.3196,10,99,99
+lora_exam,210,2.1352,0.3443,2.8285,10,207,207
